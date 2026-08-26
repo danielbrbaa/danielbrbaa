@@ -25,4 +25,4 @@
 ## 📫 Contato
 
 - 📧 **E-mail:** brbaadaniel@gmail.com
-- 💼 **LinkedIn:** [http://linkedin.com/in/brbaadaniel/]
+- 💼 **LinkedIn:** http://linkedin.com/in/brbaadaniel/
