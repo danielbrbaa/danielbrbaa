@@ -1,28 +1,14 @@
-# 👋 Olá! Eu sou Daniel Aragão
+<img src="assets/banner.svg" alt="Daniel Aragão, Desenvolvedor Full Stack em Recife, PE. Java, Python, C#, TypeScript e React." width="100%">
 
-💻 **Desenvolvedor Full Stack**
+[![LinkedIn: brbaadaniel](https://img.shields.io/badge/LinkedIn-brbaadaniel-0A66C2?style=flat-square&labelColor=161B22)](https://www.linkedin.com/in/brbaadaniel/) [![E-mail: brbaadaniel@gmail.com](https://img.shields.io/badge/E--mail-brbaadaniel%40gmail.com-238636?style=flat-square&labelColor=161B22)](mailto:brbaadaniel@gmail.com)
 
-## 🚀 Sobre mim
+Bacharel em Ciência da Computação
 
-- 🎓 Bacharel em **Ciência da Computação**
-- 💻 Atualmente trabalhando como **Desenvolvedor Full Stack**
-- 📍 Pernambuco, Brasil 🇧🇷
+## Tecnologias
 
-## 🛠️ Tecnologias
-
-### Front-end
-`HTML` `CSS` `JavaScript` `TypeScript` `React`
-
-### Back-end
-`Node.js` `Python` `Java` `APIs REST`
-
-### Banco de Dados
-`PostgreSQL` `SQL`
-
-### Ferramentas
-`Git` `GitHub` `VS Code`
-
-## 📫 Contato
-
-- 📧 **E-mail:** brbaadaniel@gmail.com
-- 💼 **LinkedIn:** http://linkedin.com/in/brbaadaniel/
+| **Linguagens** | ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=4B8BBE) ![C#](https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=A78BFA) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=4A9EFF) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) |
+| :-- | :-- |
+| **Back-end** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=14B8A6) ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-161B22?style=flat-square&logo=dotnet&logoColor=A78BFA) |
+| **Front-end** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-161B22?style=flat-square&logo=angular&logoColor=F0355B) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-161B22?style=flat-square&logo=css&logoColor=A970FF) |
+| **Dados** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=6B9BFF) ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=4FB3E8) ![Prisma](https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28) |
+| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=A78BFA) ![Gradle](https://img.shields.io/badge/Gradle-161B22?style=flat-square&logo=gradle&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white) |
